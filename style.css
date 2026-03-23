@@ -1,0 +1,206 @@
+/* ================================================
+   FoneFlow Pro X — Estilos Personalizados
+   Arquivo: style.css
+   ================================================ */
+
+/* ---------- VARIÁVEIS DE COR ---------- */
+:root {
+  --cor-primaria: #7c3aed;
+  --cor-primaria-escura: #6d28d9;
+  --cor-acento: #4f46e5;
+  --cor-fundo-escuro: #0d0d0d;
+  --cor-fundo-medio: #1a1a2e;
+  --cor-fundo-claro: #f8f9fa;
+  --cor-fundo-azul: #f0f4ff;
+  --cor-texto-muted: #9ca3af;
+  --cor-texto-card: #d1d5db;
+  --cor-borda-card: #2d2d4e;
+}
+
+/* ---------- ROLAGEM SUAVE ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- SEÇÕES — PADDING VERTICAL ---------- */
+section {
+  padding: 100px 0;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background-color: var(--cor-fundo-escuro);
+}
+
+/* ---------- HERO ---------- */
+#hero {
+  background: linear-gradient(135deg, var(--cor-fundo-escuro) 50%, var(--cor-fundo-medio) 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ---------- BADGE DE LANÇAMENTO (HERO) ---------- */
+.badge-lancamento {
+  background-color: var(--cor-primaria);
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+}
+
+/* ---------- TÍTULO DESTAQUE DO HERO ---------- */
+.hero-titulo {
+  line-height: 1.1;
+}
+
+.hero-titulo-destaque {
+  color: var(--cor-primaria);
+}
+
+/* ---------- SUBTÍTULO DO HERO ---------- */
+.hero-subtitulo {
+  color: #ccc;
+  max-width: 480px;
+}
+
+/* ---------- BOTÃO SAIBA MAIS (HERO) ---------- */
+.btn-outline-hero {
+  border-radius: 50px;
+}
+
+/* ---------- IMAGEM PRINCIPAL DO PRODUTO ---------- */
+.product-img {
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- SEÇÕES — FUNDOS ALTERNADOS ---------- */
+#sobre {
+  background-color: var(--cor-fundo-claro);
+}
+
+#funcionalidades {
+  background-color: #ffffff;
+}
+
+#specs {
+  background-color: var(--cor-fundo-azul);
+}
+
+#depoimentos {
+  background-color: var(--cor-fundo-escuro);
+  color: #fff;
+}
+
+#comprar {
+  background: linear-gradient(135deg, var(--cor-fundo-medio), var(--cor-fundo-escuro));
+  color: #fff;
+}
+
+/* ---------- LABEL DE SEÇÃO (TEXTO PEQUENO ACIMA DO TÍTULO) ---------- */
+.secao-label {
+  color: var(--cor-primaria);
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+.secao-label-claro {
+  color: #a78bfa;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+/* ---------- ESTATÍSTICAS DA SEÇÃO SOBRE ---------- */
+.stat-valor {
+  color: var(--cor-primaria);
+}
+
+/* ---------- CARDS DE FUNCIONALIDADE ---------- */
+.feature-card {
+  border: none;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--cor-acento);
+}
+
+/* ---------- ÍCONES DA TABELA DE SPECS ---------- */
+.spec-icon {
+  color: var(--cor-primaria);
+}
+
+/* ---------- CARDS DE DEPOIMENTOS ---------- */
+.testimonial-card {
+  background-color: var(--cor-fundo-medio);
+  border-radius: 16px;
+  border: 1px solid var(--cor-borda-card);
+}
+
+.testimonial-texto {
+  color: var(--cor-texto-card);
+}
+
+/* ---------- AVATAR DOS DEPOIMENTOS ---------- */
+.avatar {
+  width: 40px;
+  height: 40px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ---------- TEXTO SECUNDÁRIO (MUTED ESCURO) ---------- */
+.texto-muted-escuro {
+  color: var(--cor-texto-muted);
+}
+
+/* ---------- PREÇO DESTAQUE ---------- */
+.price-tag {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--cor-primaria);
+}
+
+/* ---------- BOTÃO CTA ---------- */
+.btn-cta {
+  background-color: var(--cor-primaria);
+  color: #fff;
+  border: none;
+  padding: 0.85rem 2.5rem;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  transition: background-color 0.3s;
+}
+
+.btn-cta:hover {
+  background-color: var(--cor-primaria-escura);
+  color: #fff;
+}
+
+/* ---------- LINKS DAS REDES SOCIAIS (RODAPÉ) ---------- */
+.link-social {
+  color: var(--cor-texto-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link-social:hover {
+  color: var(--cor-primaria);
+}
+
+/* ---------- TEXTO DO RODAPÉ ---------- */
+.footer-muted {
+  color: #6b7280;
+}
+
+/* ---------- PARÁGRAFO MAX-WIDTH (CENTRALIZADO) ---------- */
+.texto-descricao {
+  max-width: 580px;
+}

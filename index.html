@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoneFlow – Fone de Ouvido</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Estilos personalizados -->
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#">🎧 FoneFlow</a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#funcionalidades">Funcionalidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#specs">Specs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item">
+            <a class="btn btn-cta btn-sm" href="#comprar">Comprar</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== SEÇÃO 1 – HERO ========== -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <div class="col-lg-6 text-center text-lg-start">
+          <span class="badge badge-lancamento mb-3 text-uppercase fw-bold">
+            ✨ Novo Lançamento 2025
+          </span>
+          <h1 class="display-3 fw-black mb-4 hero-titulo">
+            FoneFlow <br>
+            <span class="hero-titulo-destaque">Pro X</span>
+          </h1>
+          <p class="lead mb-5 hero-subtitulo">
+            Som que liberta. Design que impressiona.
+            O fone com cancelamento de ruído que vai mudar a forma como você ouve música.
+          </p>
+          <div class="d-flex gap-3 justify-content-center justify-content-lg-start flex-wrap">
+            <a href="#comprar" class="btn btn-cta btn-lg">
+              Quero o meu <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="#funcionalidades" class="btn btn-outline-light btn-lg btn-outline-hero">
+              Saiba mais
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <img src="https://placehold.co/560x400/1a1a2e/7c3aed?text=FoneFlow+Pro+X"
+               alt="FoneFlow Pro X"
+               class="img-fluid product-img" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 2 – SOBRE ========== -->
+  <section id="sobre">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <div class="col-lg-6 text-center">
+          <img src="https://placehold.co/500x380/e0e7ff/4f46e5?text=Produto+em+uso"
+               alt="Pessoa usando o FoneFlow"
+               class="img-fluid rounded-4 shadow" />
+        </div>
+
+        <div class="col-lg-6">
+          <span class="text-uppercase fw-bold secao-label">Sobre o Produto</span>
+          <h2 class="display-5 fw-bold mt-2 mb-4">O que é o FoneFlow Pro X?</h2>
+          <p class="lead text-muted">
+            O FoneFlow Pro X é um fone de ouvido sem fio com cancelamento ativo de ruído,
+            desenvolvido para quem exige o melhor em qualidade de áudio e conforto.
+          </p>
+          <p class="text-muted">
+            Ideal para trabalho, viagem e momentos de pura imersão musical.
+            Cada detalhe foi pensado para proporcionar a melhor experiência sonora do mercado.
+          </p>
+          <div class="d-flex gap-4 mt-4 flex-wrap">
+            <div class="text-center">
+              <div class="fw-bold fs-3 stat-valor">40h</div>
+              <small class="text-muted">de bateria</small>
+            </div>
+            <div class="text-center">
+              <div class="fw-bold fs-3 stat-valor">35dB</div>
+              <small class="text-muted">redução de ruído</small>
+            </div>
+            <div class="text-center">
+              <div class="fw-bold fs-3 stat-valor">255g</div>
+              <small class="text-muted">peso leve</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 3 – FUNCIONALIDADES ========== -->
+  <section id="funcionalidades">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-bold secao-label">Diferenciais</span>
+        <h2 class="display-5 fw-bold mt-2">Por que escolher o FoneFlow?</h2>
+        <p class="lead text-muted mx-auto texto-descricao">
+          Tecnologia de ponta reunida em um único produto para elevar sua experiência sonora.
+        </p>
+      </div>
+
+      <div class="row gy-4">
+
+        <div class="col-sm-6 col-xl-3">
+          <div class="card feature-card p-4 h-100 shadow-sm">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-music-note-beamed"></i>
+            </div>
+            <h5 class="fw-bold">Áudio de Alta Fidelidade</h5>
+            <p class="text-muted mb-0">
+              Drivers de 40mm com resposta de 20Hz a 20kHz. Ouça cada detalhe da sua música.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-3">
+          <div class="card feature-card p-4 h-100 shadow-sm">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-volume-mute-fill"></i>
+            </div>
+            <h5 class="fw-bold">Cancelamento de Ruído (ANC)</h5>
+            <p class="text-muted mb-0">
+              Tecnologia ANC híbrida que elimina até 35dB de ruído ambiente. Foco total.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-3">
+          <div class="card feature-card p-4 h-100 shadow-sm">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-battery-charging"></i>
+            </div>
+            <h5 class="fw-bold">40h de Bateria</h5>
+            <p class="text-muted mb-0">
+              Carregamento rápido USB-C. 10 min de carga = 3h de uso. Nunca fique sem música.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-3">
+          <div class="card feature-card p-4 h-100 shadow-sm">
+            <div class="feature-icon mb-3">
+              <i class="bi bi-phone"></i>
+            </div>
+            <h5 class="fw-bold">Multi-Dispositivo</h5>
+            <p class="text-muted mb-0">
+              Conecte-se a dois dispositivos ao mesmo tempo via Bluetooth 5.3.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 4 – ESPECIFICAÇÕES ========== -->
+  <section id="specs">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-bold secao-label">Técnico</span>
+        <h2 class="display-5 fw-bold mt-2">Especificações Técnicas</h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <table class="table table-striped table-hover rounded-4 overflow-hidden shadow-sm">
+            <thead class="table-dark">
+              <tr>
+                <th>Característica</th>
+                <th>Detalhe</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><i class="bi bi-bluetooth me-2 spec-icon"></i>Conectividade</td>
+                <td>Bluetooth 5.3 + P2 3,5mm</td>
+              </tr>
+              <tr>
+                <td><i class="bi bi-battery-full me-2 spec-icon"></i>Autonomia</td>
+                <td>40h (ANC off) / 28h (ANC on)</td>
+              </tr>
+              <tr>
+                <td><i class="bi bi-lightning-charge me-2 spec-icon"></i>Carregamento</td>
+                <td>USB-C, 10min = 3h</td>
+              </tr>
+              <tr>
+                <td><i class="bi bi-speaker me-2 spec-icon"></i>Driver</td>
+                <td>40mm, dinâmico</td>
+              </tr>
+              <tr>
+                <td><i class="bi bi-box me-2 spec-icon"></i>Peso</td>
+                <td>255g</td>
+              </tr>
+              <tr>
+                <td><i class="bi bi-palette me-2 spec-icon"></i>Cores</td>
+                <td>Preto Matte, Branco Polar, Azul Oceano</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 5 – DEPOIMENTOS ========== -->
+  <section id="depoimentos">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="text-uppercase fw-bold secao-label-claro">Avaliações</span>
+        <h2 class="display-5 fw-bold mt-2">O que dizem nossos clientes</h2>
+      </div>
+
+      <div class="row gy-4">
+
+        <div class="col-md-4">
+          <div class="testimonial-card p-4 h-100">
+            <div class="text-warning mb-3">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="mb-3 testimonial-texto">
+              "Melhor fone que já tive. O cancelamento de ruído é incrível para home office!"
+            </p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center avatar">AL</div>
+              <div>
+                <div class="fw-bold text-white">Ana Lima</div>
+                <small class="texto-muted-escuro">Designer</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card p-4 h-100">
+            <div class="text-warning mb-3">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <p class="mb-3 testimonial-texto">
+              "Uso nas minhas viagens longas. 40 horas de bateria salvam minha vida."
+            </p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center avatar">CS</div>
+              <div>
+                <div class="fw-bold text-white">Carlos Souza</div>
+                <small class="texto-muted-escuro">Consultor</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card p-4 h-100">
+            <div class="text-warning mb-3">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+            </div>
+            <p class="mb-3 testimonial-texto">
+              "Conforto absurdo. Fico horas usando sem sentir nada. Vale cada centavo."
+            </p>
+            <div class="d-flex align-items-center gap-2">
+              <div class="rounded-circle bg-secondary d-flex align-items-center justify-content-center avatar">JR</div>
+              <div>
+                <div class="fw-bold text-white">Juliana Rocha</div>
+                <small class="texto-muted-escuro">Professora</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 6 – COMPRAR / CTA ========== -->
+  <section id="comprar">
+    <div class="container text-center">
+
+      <span class="text-uppercase fw-bold secao-label-claro">Oferta Especial</span>
+      <h2 class="display-4 fw-bold mt-2 mb-2">Garanta o seu FoneFlow Pro X</h2>
+      <p class="mb-4 texto-muted-escuro">Frete grátis + garantia de 1 ano incluída</p>
+
+      <div class="d-inline-block mb-4">
+        <div class="texto-muted-escuro">De <s>R$ 899,00</s> por apenas</div>
+        <div class="price-tag">R$ 649,90</div>
+        <div class="texto-muted-escuro">ou <strong class="text-white">10x de R$ 64,99</strong> sem juros</div>
+      </div>
+
+      <div class="mb-5">
+        <a href="#" class="btn btn-cta btn-lg d-block d-sm-inline-block">
+          <i class="bi bi-bag-check me-2"></i>Comprar Agora
+        </a>
+      </div>
+
+      <div class="d-flex justify-content-center flex-wrap gap-4 texto-muted-escuro">
+        <span><i class="bi bi-truck me-1"></i> Frete grátis para todo o Brasil</span>
+        <span><i class="bi bi-shield-lock me-1"></i> Compra 100% segura</span>
+        <span><i class="bi bi-arrow-counterclockwise me-1"></i> 30 dias para devolver</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="bg-black text-white py-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-md-4">
+          <div class="fw-bold fs-5">🎧 FoneFlow</div>
+          <small class="footer-muted">Som que liberta. Design que impressiona.</small>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="d-flex justify-content-center gap-3 fs-5">
+            <a href="#" class="link-social"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="link-social"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="link-social"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <small class="footer-muted">contato@foneflow.com.br</small><br />
+          <small class="footer-muted">© 2025 FoneFlow. Todos os direitos reservados.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
